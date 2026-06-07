@@ -2,7 +2,7 @@
 
 🏭 **10+ years** in Supply Chain | Demand Planning · S&OP/IBP · Inventory · E&O/SLOB  
 🤖 **Building:** VibeBI — end-to-end SC Intelligence Platform  
-🎯 **Target:** Data Analyst / Data Scientist roles in FMCG · Healthcare · Logistics  
+🎯 **Target:** Data Analyst / Data Scientist / SC Analytics / SCM roles in FMCG · Healthcare · Logistics  
 📍 **Based in:** Ho Chi Minh City, Vietnam
 
 ---
